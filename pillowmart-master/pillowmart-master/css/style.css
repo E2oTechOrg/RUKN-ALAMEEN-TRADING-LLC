@@ -201,7 +201,7 @@ p {
   line-height: 2;
   font-size: 15px;
   margin-bottom: 0px;
-  color: #795376;
+  color: #EAF1F8;
   font-weight: 400;
 }
 
@@ -541,8 +541,8 @@ ul {
   display: inline-block;
   padding: 17px 50px;
   border-radius: 5px;
-  background-color: #B08EAD;
-  border: 2px solid #B08EAD;
+  background-color: #EAF1F8;
+  border: 2px solid #EAF1F8;
   font-size: 15px;
   font-weight: 500;
   -webkit-transition: 0.5s;
@@ -570,7 +570,7 @@ ul {
   padding: 18px 36px;
   border-radius: 5px;
   background-color: transparent;
-  border: 1px solid #B08EAD;
+  border: 1px solid #EAF1F8;
   font-size: 15px;
   font-weight: 700;
   color: #B08EAD;
