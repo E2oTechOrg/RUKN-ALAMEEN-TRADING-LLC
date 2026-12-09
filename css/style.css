@@ -541,20 +541,20 @@ ul {
   display: inline-block;
   padding: 17px 50px;
   border-radius: 5px;
-  background-color: #B08EAD;
-  border: 2px solid #B08EAD;
+  background-color:#dedae0;
+  border: 2px solid #4B3049;
   font-size: 15px;
   font-weight: 500;
   -webkit-transition: 0.5s;
   transition: 0.5s;
   text-transform: capitalize;
-  color: #fff;
+  color: #600a0a;
 }
 
 /* line 36, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_button.scss */
 .btn_1:hover {
   background-color: #fff;
-  color: #B08EAD;
+  color: #4B3049;
 }
 
 @media (max-width: 991px) {
@@ -569,11 +569,11 @@ ul {
   display: inline-block;
   padding: 18px 36px;
   border-radius: 5px;
-  background-color: transparent;
-  border: 1px solid #B08EAD;
+  background-color: #dedae0;
+  border: 1px solid #4B3049;
   font-size: 15px;
   font-weight: 700;
-  color: #B08EAD;
+  color: #600a0a;
   text-transform: uppercase;
   font-weight: 400;
   -webkit-transition: 0.5s;
@@ -582,8 +582,8 @@ ul {
 
 /* line 56, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_button.scss */
 .btn_3:hover {
-  background-color: #B08EAD;
-  color: #fff;
+  background-color: #fff;
+  color: #4B3049;
 }
 
 @media (max-width: 991px) {
@@ -2103,8 +2103,8 @@ ul {
 
 /* line 1496, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_blog.scss */
 .single_sidebar_widget .btn_1:hover {
-  color: #B08EAD !important;
-  border: 1px solid #B08EAD;
+  color: #4B3049 !important;
+  border: 1px solid #4B3049;
 }
 
 /*============ End Blog Single Styles  =============*/
@@ -2497,7 +2497,7 @@ ul {
   content: "";
   left: 0;
   bottom: 0;
-  background-color: #B08EAD;
+  background-color: #4B3049;
   width: 196px;
   height: 618px;
 }
@@ -3128,7 +3128,7 @@ input:focus {
 .client_review {
   padding: 100px 0;
   text-align: center;
-  background-color: #B08EAD;
+  background-color: #4B3049;
   position: relative;
 }
 
@@ -6118,7 +6118,7 @@ input:focus {
 
 /* line 2168, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_product.scss */
 .cart_area .btn_1:hover {
-  border: 1px solid #B08EAD !important;
+  border: 1px solid #4B3049 !important;
 }
 
 /************ new arrival css here ****************/
@@ -8305,13 +8305,13 @@ h6 {
 
 /* line 81, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_contact.scss */
 .form-contact .form-group .btn_1:hover {
-  border: 1px solid #B08EAD;
+  border: 1px solid #4B3049;
   color: #B08EAD !important;
 }
 
 /* line 84, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_contact.scss */
 .form-contact .form-group .btn_1:hover i {
-  color: #B08EAD;
+  color: #4B3049;
   color: #fff !important;
 }
 
@@ -8689,5 +8689,160 @@ h6 {
     margin-right: 25px;
   }
 }
+
+/* Footer Design */
+
+.footer_part {
+    background-color: #ffffff;
+}
+
+.footer_part .footer_iner {
+    padding: 65px 0 45px;
+}
+
+.footer_column h4 {
+    color: #102c50;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer_column h4::after {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 2px;
+    background: #d4a64a;
+    margin-top: 10px;
+}
+
+.footer_column p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.footer_logo img {
+    max-width: 210px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.footer_column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer_column ul li {
+    margin-bottom: 13px;
+}
+
+.footer_column ul li a {
+    color: #666666;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer_column ul li a:hover {
+    color: #d4a64a;
+    padding-left: 5px;
+}
+
+.footer_column .social_icon {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.footer_column .social_icon a {
+    height: 38px;
+    width: 38px;
+    line-height: 38px;
+    margin-right: 8px;
+    background-color: #102c50;
+    color: #ffffff;
+    border-radius: 50%;
+    display: inline-block;
+    text-align: center;
+}
+
+.footer_column .social_icon a:hover {
+    background-color: #d4a64a;
+}
+
+.footer_contact_btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #102c50;
+    color: #ffffff;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.footer_contact_btn:hover {
+    background: #d4a64a;
+    color: #ffffff;
+}
+
+/* Copyright */
+
+.footer_part .copyright_part {
+    background-color: #f4f5f7;
+    padding: 22px 0;
+}
+
+.footer_part .copyright_part .copyright_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer_part .copyright_part .copyright_text p {
+    color: #666666;
+    font-size: 13px;
+    margin: 0;
+}
+
+.footer_part .copyright_part .copyright_link a {
+    color: #102c50;
+    font-size: 13px;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.footer_part .copyright_part .copyright_link a:hover {
+    color: #d4a64a;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    .footer_part .footer_iner {
+        padding: 45px 0 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer_part .copyright_part .copyright_text {
+        display: block;
+    }
+
+    .footer_part .copyright_part .copyright_link {
+        margin-top: 15px;
+    }
+
+    .footer_part .copyright_part .copyright_link a {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+}
+
 
 /*# sourceMappingURL=../css/style.map */
