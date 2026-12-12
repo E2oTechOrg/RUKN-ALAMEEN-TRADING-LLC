@@ -2405,7 +2405,7 @@ ul {
   }
   /* line 213, /Applications/MAMP/htdocs/old/palash/cl/shop_html/sass/_menu.scss */
   .navbar-brand img {
-    max-width: 120px;
+    max-width: 300px;
     margin: 0 auto;
     position: absolute;
     left: 0;
@@ -8689,5 +8689,41 @@ h6 {
     margin-right: 25px;
   }
 }
+/* Logo responsive design */
+.navbar-brand {
+    display: inline-block;
+    padding: 0;
+}
 
+.site-logo {
+    width: 200px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Tablet view */
+@media (max-width: 991px) {
+    .site-logo {
+        width: 170px;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 576px) {
+    .site-logo {
+        width: 190px;
+        height: auto;
+        max-height: 75px;
+        object-fit: contain;
+    }
+
+    .navbar-brand {
+        margin-right: 0;
+    }
+
+    .navbar {
+        padding: 10px 15px;
+    }
+}
 /*# sourceMappingURL=../css/style.map */
