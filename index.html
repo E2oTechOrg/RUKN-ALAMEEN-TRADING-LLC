@@ -1,511 +1,245 @@
 <!doctype html>
-<html lang="zxx">
-
+<html lang="en">
 <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>RUKN ALAMEEN TRADING L.L.C.</title>
-    <link rel="icon" href="img/Rukn_logo_symbol_only.png">
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <!-- animate CSS -->
-    <link rel="stylesheet" href="css/animate.css">
-    <!-- owl carousel CSS -->
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <!-- font awesome CSS -->
-    <link rel="stylesheet" href="css/all.css">
-    <!-- flaticon CSS -->
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/themify-icons.css">
-    <!-- font awesome CSS -->
-    <link rel="stylesheet" href="css/magnific-popup.css">
-    <!-- swiper CSS -->
-    <link rel="stylesheet" href="css/slick.css">
-    <!-- style CSS -->
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RUKN ALAMEEN TRADING L.L.C.</title>
+<meta name="description" content="Building materials, hardware, pipes, fittings and swimming pool supplies in the UAE.">
+<link rel="icon" href="img/Rukn_logo_symbol_only.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#14213d;--ink2:#1f3057;--steel:#eef1f5;--line:#d9dfe8;--paper:#fff;--amber:#f2a900;--amber-d:#c98a00;--pool:#1b8fa6;--text:#2b3548;--muted:#667085;--r:14px;--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Barlow Condensed',Impact,sans-serif;line-height:1.05;color:var(--ink);letter-spacing:.2px}
+h1{font-size:clamp(2.6rem,7vw,5rem)}
+h2{font-size:clamp(2rem,4.5vw,3.2rem)}
+h3{font-size:1.5rem}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:clamp(56px,9vw,110px) 0}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;border:2px solid transparent;transition:transform .2s,background .2s,color .2s}
+.btn-primary{background:var(--amber);color:var(--ink)}
+.btn-primary:hover{background:var(--amber-d);transform:translateY(-2px)}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink2)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:box-shadow .3s,padding .3s;padding:12px 0;background:#fff;box-shadow:0 1px 0 var(--line)}
+header.scrolled{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 18px rgba(20,33,61,.1);padding:8px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo img{height:52px;width:auto}
+.menu{display:flex;gap:30px;list-style:none;font-weight:600}
+.menu a{color:var(--ink);position:relative;padding:6px 0;transition:color .3s}
+header.scrolled .menu a{color:var(--ink)}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--amber);transition:width .25s}
+.menu a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{display:block;width:26px;height:3px;background:var(--ink);border-radius:2px;position:relative;transition:.3s;content:""}
+.burger span::before{position:absolute;top:-8px}
+.burger span::after{position:absolute;top:8px}
+header.scrolled .burger span,header.scrolled .burger span::before,header.scrolled .burger span::after{background:var(--ink)}
+.burger.open span{background:transparent!important}
+.burger.open span::before{top:0;transform:rotate(45deg);background:var(--ink)}
+.burger.open span::after{top:0;transform:rotate(-45deg);background:var(--ink)}
+.hero{min-height:100vh;display:flex;align-items:center;color:#fff;position:relative;padding:130px 0 90px;background:linear-gradient(105deg,rgba(20,33,61,.97) 35%,rgba(20,33,61,.55)),url("img/Dubai%20Construction%20Skyline%20and%20Supplies.png") center/cover no-repeat,var(--ink)}
+.hero .wrap{width:100%}
+.hero h1{color:#fff;max-width:11ch}
+.hero p{font-size:1.15rem;max-width:520px;margin:22px 0 34px;color:#d8deea}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-bar{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.15)}
+.hero-bar ul{display:flex;list-style:none;overflow-x:auto;gap:36px;padding:16px 20px;max-width:var(--max);margin:0 auto;white-space:nowrap;font-weight:600;font-size:.95rem;scrollbar-width:none}
+.hero-bar li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--amber);margin-right:10px;border-radius:2px}
+.head{max-width:640px;margin-bottom:48px}
+.head p{color:var(--muted);margin-top:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;margin-bottom:clamp(48px,8vw,90px)}
+.row:last-child{margin-bottom:0}
+.row:nth-child(even) .row-img{order:2}
+.row-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--steel);position:relative}
+.row-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.row:hover .row-img img{transform:scale(1.05)}
+.row-img::after{content:"";position:absolute;left:0;bottom:0;height:6px;width:34%;background:var(--amber)}
+.row small{display:block;color:var(--amber-d);font-weight:600;margin-bottom:10px}
+.row p{margin:14px 0 24px;color:var(--muted);max-width:46ch}
+.cats{background:var(--steel)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,33,61,.14)}
+.card .ph{aspect-ratio:3/2;overflow:hidden;background:var(--line)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.07)}
+.card .tx{padding:20px 22px 24px}
+.card h3{font-size:1.35rem;margin-bottom:6px}
+.card span{color:var(--muted);font-size:.95rem}
+.quotes{background:var(--ink);color:#fff;text-align:center}
+.qbox{max-width:760px;margin:0 auto;position:relative;min-height:190px}
+.q{position:absolute;inset:0;opacity:0;transform:translateY(14px);transition:.6s;pointer-events:none}
+.q.on{opacity:1;transform:none;pointer-events:auto}
+.q p{font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.5rem,3.6vw,2.3rem);line-height:1.25;font-weight:600}
+.q b{display:block;margin-top:18px;color:var(--amber);font-weight:600;font-size:.95rem}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:20px}
+.dots button{width:12px;height:12px;border-radius:50%;border:0;background:#4a5a80;cursor:pointer;transition:.3s}
+.dots button.on{background:var(--amber);width:32px;border-radius:8px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.why{padding:28px 24px;border-top:4px solid var(--amber);background:var(--steel);border-radius:0 0 var(--r) var(--r)}
+.why:nth-child(2n){border-top-color:var(--pool)}
+.why h4{font-size:1.4rem;margin-bottom:8px}
+.why p{color:var(--muted);font-size:.95rem}
+.cta{background:linear-gradient(120deg,var(--amber),#ffc83d);text-align:center}
+.cta p{max-width:560px;margin:14px auto 30px;color:#3a3a2a}
+.cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{background:var(--ink);color:#b9c3d8;padding-top:64px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:36px;padding-bottom:44px}
+footer h4{color:#fff;font-size:1.3rem;margin-bottom:16px}
+footer ul{list-style:none}
+footer li{margin-bottom:9px}
+footer a:hover{color:var(--amber)}
+.ci{display:flex;gap:12px;align-items:flex-start}
+.ci svg{flex:none;width:20px;height:20px;margin-top:4px;color:var(--amber)}
+
+.flogo img{height:56px;width:auto;margin-bottom:14px;background:#fff;padding:6px 10px;border-radius:8px}
+.copy{border-top:1px solid rgba(255,255,255,.12);padding:20px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem}
+.copy div{display:flex;gap:20px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.l{transform:translateX(-46px)}
+.rv.r{transform:translateX(46px)}
+.rv.z{transform:scale(.94)}
+.rv.in{opacity:1;transform:none}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--amber);z-index:60}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+@media (max-width:991px){
+.burger{display:block}
+.menu{position:fixed;top:0;right:-100%;width:min(300px,80vw);height:100vh;background:#fff;flex-direction:column;padding:90px 30px;gap:20px;box-shadow:-10px 0 40px rgba(0,0,0,.2);transition:right .35s;font-size:1.15rem}
+.menu.open{right:0}
+.menu a{color:var(--ink)!important}
+.grid,.why-grid{grid-template-columns:repeat(2,1fr)}
+.fgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+.logo img{height:44px}
+.hero{min-height:92vh;padding-top:110px;background:linear-gradient(180deg,rgba(20,33,61,.9),rgba(20,33,61,.97)),url("img/Dubai%20Construction%20Skyline%20and%20Supplies.png") center/cover no-repeat,var(--ink)}
+.hero .btn{flex:1;text-align:center}
+.row{grid-template-columns:1fr}
+.row:nth-child(even) .row-img{order:0}
+.grid,.why-grid,.fgrid{grid-template-columns:1fr}
+.qbox{min-height:260px}
+.rv.l,.rv.r{transform:translateY(30px)}
+.copy{flex-direction:column}}
+</style>
 </head>
-
 <body>
-    <style>
-        /* Mobile and Tablet Logo */
-@media (max-width: 991px) {
-    .navbar-brand img {
-        width: 200px !important;
-        max-width: 200px !important;
-        height: auto;
-        margin: 0 auto;
-        position: absolute;
-        left: 0;
-        right: 0;
-        display: inline-block;
-        top: 3px;
-    }
-
-    .navbar-brand {
-        width: 100%;
-    }
-}
-    </style>
-    <!--::header part start::-->
-   <header class="main_menu home_menu">
-        <div class="container">
-            <div class="row align-items-center justify-content-center">
-                <div class="col-lg-12">
-                    <nav class="navbar navbar-expand-lg navbar-light">
-                        <a class="navbar-brand" href="index.html"> <img src="img/Rukn_Alameen_Trading_Logo_v1.png" alt="logo"> </a>
-                        <button class="navbar-toggler" type="button" data-toggle="collapse"
-                            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                            aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="menu_icon"><i class="fas fa-bars"></i></span>
-                        </button>
-
-                        <div class="collapse navbar-collapse main-menu-item" id="navbarSupportedContent">
-                            <ul class="navbar-nav">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="index.html">Home</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="about.html">about</a>
-                                </li>
-                               <li class="nav-item">
-                                   <a class="nav-link" href="product_list.html">Services</a>
-                                  </li>
-                                <!-- <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="blog.html" id="navbarDropdown_3"
-                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                        pages
-                                    </a>
-                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown_2">
-                                        <a class="dropdown-item" href="login.html"> 
-                                            login
-                                            
-                                        </a>
-                                        <a class="dropdown-item" href="checkout.html">product checkout</a>
-                                        <a class="dropdown-item" href="cart.html">shopping cart</a>
-                                         <a class="dropdown-item" href="confirmation.html">confirmation</a>
-                                        <a class="dropdown-item" href="elements.html">elements</a>
-                                    </div> -->
-                                <!-- </li> --> 
-                                
-                                <!-- <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="blog.html" id="navbarDropdown_2"
-                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                        blog
-                                    </a> -->
-                                    <!-- <div class="dropdown-menu" aria-labelledby="navbarDropdown_2">
-                                        <a class="dropdown-item" href="blog.html"> blog</a>
-                                        <a class="dropdown-item" href="single-blog.html">Single blog</a>
-                                    </div> -->
-                                <!-- </li> --> 
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" href="contact.html">Contact</a>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="hearer_icon d-flex align-items-center">
-                            <a id="search_1" href="javascript:void(0)"><i class="ti-search"></i></a>
-                            <!-- <a href="cart.html">
-                                <i class="flaticon-shopping-cart-black-shape"></i>
-                            </a> -->
-                        </div>
-                    </nav>
-                </div>
-            </div>
-        </div>
-        <div class="search_input" id="search_input_box">
-            <div class="container ">
-                <form class="d-flex justify-content-between search-inner">
-                    <input type="text" class="form-control" id="search_input" placeholder="Search Here">
-                    <button type="submit" class="btn"></button>
-                    <span class="ti-close" id="close_search" title="Close Search"></span>
-                </form>
-            </div>
-        </div>
-    </header>
-    <!-- Header part end-->
-
-    <!-- banner part start-->
-    <section class="banner_part">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-5">
-                    <div class="banner_text">
-                        <div class="banner_text_iner">
-                            <h1>Quality Building & Construction Materials</h1>
-                            <p>Reliable Trading Solutions for Building Materials, Hardware, Pipes & Industrial Supplies.</p>
-                            <a href="product_list.html" class="btn_1">shop now</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="banner_img" >
-            <img src="img/Dubai Construction Skyline and Supplies.png" alt="#" width="700px" height="100%" class="img-fluid"style="padding: 50px;" >
-            <img src="img/banner_pattern.png " alt="#" class="pattern_img img-fluid">
-        </div>
-    </section>
-    <!-- banner part start-->
-
-    <!-- product list start-->
-    <section class="single_product_list">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="single_product_iner">
-                        <div class="row align-items-center justify-content-between">
-                            <div class="col-lg-6 col-sm-6">
-                                <div class="single_product_img">
-                                    <img src="img/Swimming_Pool_Supplies.jpg" class="img-fluid" alt="#">
-                                    <img src="img/Purple.png" alt="#" class="product_overlay img-fluid">
-                                </div>
-                            </div>
-                            <div class="col-lg-5 col-sm-6">
-                                <div class="single_product_content">
-                                    <h5>Quality Trading Solutions</h5>
-                                    <h2> <a href="single-product.html">Swimming Pool Supplies</a> </h2>
-                                    <a href="product_list.html" class="btn_3">EXPLORE PRODUCTS</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="single_product_iner">
-                        <div class="row align-items-center justify-content-between">
-                            <div class="col-lg-6 col-sm-6">
-                                <div class="single_product_img">
-                                    <img src="img/Stainless_steel.jpg" class="img-fluid" alt="#">
-                                    <img src="img/Purple.png" alt="#" class="product_overlay img-fluid">
-                                </div>
-                            </div>
-                            <div class="col-lg-5 col-sm-6">
-                                <div class="single_product_content">
-                                    <h5>Quality Trading Solutions</h5>
-                                    <h2> <a href="single-product.html">Pipes & Fittings</a> </h2>
-                                    <a href="product_list.html" class="btn_3">Quality Trading Solutions</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="single_product_iner">
-                        <div class="row align-items-center justify-content-between">
-                            <div class="col-lg-6 col-sm-6">
-                                <div class="single_product_img">
-                                    <img src="img/Materials.jpg" class="img-fluid" alt="#">
-                                    <img src="img/Purple.png" alt="#" class="product_overlay img-fluid">
-                                </div>
-                            </div>
-                            <div class="col-lg-5 col-sm-6">
-                                <div class="single_product_content">
-                                    <h5>Quality Trading Solutions</h5>
-                                    <h2> <a href="single-product.html">Building & Construction Materials</a> </h2>
-                                    <a href="product_list.html" class="btn_3">EXPLORE PRODUCTS</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- product list end-->
-
-
-    <!-- trending item start-->
-    <section class="trending_items">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section_tittle text-center">
-                        <h2>Our Trading Categories</h2>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <div class="single_product_item_thumb">
-                            <img src="img/Stainless_bolt_Nut.jpg" alt="#" class="img-fluid">
-                        </div>
-                        <h3> <a href="single-product.html">Quality Fasteners for Construction & Industrial Use</a> </h3>
-                        <p>Quality Products</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <img src="img/Bricks.jpg" alt="#" class="img-fluid">
-                        <h3> <a href="single-product.html">Reliable Supplies for Building and Construction</a> </h3>
-                        <p>Reliable Supplies</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <img src="img/Pipe.jpg" alt="#" class="img-fluid">
-                        <h3> <a href="single-product.html">Industrial Pipes, Connectors & Fittings</a> </h3>
-                        <p>Wide Product Range</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <img src="img/swimming_pipe.jpg" alt="#" class="img-fluid">
-                        <h3> <a href="single-product.html">Quality Swimming Pool Products & Equipment</a> </h3>
-                        <p>From $5</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <img src="img/Construction_tool.jpg" alt="#" class="img-fluid">
-                        <h3> <a href="single-product.html">Hardware Tools for Building & Construction</a> </h3>
-                        <p>From $5</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-sm-6">
-                    <div class="single_product_item">
-                        <img src="img/construction binding wire.jpg" alt="#" class="img-fluid">
-                        <h3> <a href="single-product.html">Wholesale Building & Industrial Supplies</a> </h3>
-                        <p>From $5</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- trending item end-->
-
-    <!-- client review part here -->
-    <section class="client_review">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="client_review_slider owl-carousel">
-                        <div class="single_client_review">
-                            <div class="client_img">
-                                <img src="img/client.png" alt="#">
-                            </div>
-                            <p>"Your Trusted Partner for Quality Building Materials, Construction Supplies and Industrial Trading Solutions.</p>
-                            <h5>- RUKN ALAMEEN TRADING L.L.C.</h5>
-                        </div>
-                        <div class="single_client_review">
-                            <div class="client_img">
-                                <img src="img/client_1.png" alt="#">
-                            </div>
-                            <p>"Delivering Reliable Solutions in Hardware, Pipes, Fittings and Construction Materials to Meet Your Business Needs.</p>
-                            <h5>- RUKN ALAMEEN TRADING L.L.C.</h5>
-                        </div>
-                        <div class="single_client_review">
-                            <div class="client_img">
-                                <img src="img/client_2.png" alt="#">
-                            </div>
-                            <p>"Committed to Quality Products, Dependable Service and Long-Term Business Partnerships Across the UAE.</p>
-                            <h5>- RUKN ALAMEEN TRADING L.L.C.</h5>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- client review part end -->
-
-
-    <!-- feature part here -->
-    <section class="feature_part section_padding">
-        <div class="container">
-            <div class="row justify-content-between">
-                <div class="col-lg-6">
-                    <div class="feature_part_tittle">
-                        <h3>Building Materials & Industrial Trading Solutions</h3>
-                    </div>
-                </div>
-                <div class="col-lg-5">
-                    <div class="feature_part_content">
-                        <p>RUKN ALAMEEN TRADING L.L.C. specializes in building materials, construction supplies, hardware tools, bolts, nuts, screws, pipes, fittings and swimming pool products.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single_feature_part">
-                        <img src="img/icon/feature_icon_1.svg" alt="#">
-                        <h4>Credit Card Support</h4>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single_feature_part">
-                        <img src="img/icon/feature_icon_2.svg" alt="#">
-                        <h4>Online Order</h4>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single_feature_part">
-                        <img src="img/icon/feature_icon_3.svg" alt="#">
-                        <h4>Free Delivery</h4>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-sm-6">
-                    <div class="single_feature_part">
-                        <img src="img/icon/feature_icon_4.svg" alt="#">
-                        <h4>Product with Gift</h4>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- feature part end -->
-
-    <!-- subscribe part here -->
-    <section class="subscribe_part section_padding">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="subscribe_part_content">
-                        <h2>Looking for Quality Building Materials?</h2>
-                        <p>Contact RUKN ALAMEEN TRADING L.L.C. for building materials, construction supplies, hardware tools, pipes, fittings and swimming pool products.</p>
-                        <div class="subscribe_form">
-                            <input type="email" placeholder="Enter your email address">
-                            <a href="#" class="btn_1">Subscribe</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- subscribe part end -->
-
-    <!--::footer_part start::-->
-    
-<footer class="footer_part">
-
-    <div class="footer_iner">
-        <div class="container">
-            <div class="row">
-
-                <!-- Company Information -->
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer_column">
-                        <div class="footer_logo">
-                            <a href="index.html">
-                                <img src="img/Rukn_Alameen_Trading_Logo.png"
-                                     alt="Rukn Alameen Trading">
-                            </a>
-                        </div>
-
-                        <p>
-                            Your trusted partner for quality building
-                            materials, hardware, pipes and fittings.
-                        </p>
-
-                        <div class="social_icon">
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#"><i class="fab fa-instagram"></i></a>
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Company -->
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer_column">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about.html">About Us</a></li>
-                            <li><a href="product_list.html">Products</a></li>
-                            <!-- <li><a href="blog.html">Blog</a></li> -->
-                            <li><a href="contact.html">Contact Us</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Company Policies -->
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer_column">
-                        <h4>Company Policies</h4>
-                        <ul>
-                            <li><a href="privacy.html">Privacy Policy</a></li>
-                            <li><a href="terms.html">Terms & Conditions</a></li>
-                            <li><a href="payment.html">Payment Policy</a></li>
-                            <li><a href="shipping.html">Shipping Policy</a></li>
-                            <li><a href="refund.html">Refund Policy</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Contact -->
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer_column">
-                        <h4>Contact Us</h4>
-
-                        <p>
-                            <i class="fas fa-envelope"></i>
-                            YOUR EMAIL
-                        </p>
-
-                        <p>
-                            <i class="fas fa-phone"></i>
-                            YOUR PHONE NUMBER
-                        </p>
-
-                        <p>
-                            <i class="fas fa-map-marker-alt"></i>
-                            Dubai, United Arab Emirates
-                        </p>
-
-                        <a href="contact.html" class="footer_contact_btn">
-                            Get in Touch
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <!-- Copyright -->
-    <div class="copyright_part">
-        <div class="container">
-            <div class="copyright_text">
-                <p>
-                    Copyright &copy;
-                    <script>
-                        document.write(new Date().getFullYear());
-                    </script>
-                    RUKN ALAMEEN TRADING L.L.C.
-                    All rights reserved.
-                </p>
-
-                <div class="copyright_link">
-                    <a href="terms.html">Terms & Conditions</a>
-                    <a href="privacy.html">Privacy Policy</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
+<div class="progress" id="bar"></div>
+<header id="hdr">
+<div class="wrap nav">
+<a class="logo" href="index.html"><img src="img/Rukn_Alameen_Trading_Logo_v1.png" alt="Rukn Alameen Trading"></a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+<ul class="menu" id="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="product_list.html">Services</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="wrap">
+<h1 class="rv">Quality building and construction materials</h1>
+<p class="rv" style="--d:.15s">Reliable trading solutions for building materials, hardware tools, fasteners, pipes and fittings across the UAE.</p>
+<div class="btns rv" style="--d:.3s">
+<a href="product_list.html" class="btn btn-primary">Shop now</a>
+<a href="contact.html" class="btn btn-ghost">Request a quote</a>
+</div>
+</div>
+<div class="hero-bar"><ul><li>Building materials</li><li>Hardware tools</li><li>Bolts, nuts and screws</li><li>Pipes and fittings</li><li>Swimming pool supplies</li></ul></div>
+</section>
+<section>
+<div class="wrap">
+<div class="head rv"><h2>What we supply</h2><p>Everything your site needs, from structure to finishing and pool systems.</p></div>
+<div class="row">
+<div class="row-img rv l"><img src="img/Swimming_Pool_Supplies.jpg" alt="Swimming pool supplies" loading="lazy"></div>
+<div class="rv r"><small>Quality trading solutions</small><h2>Swimming pool supplies</h2><p>Swimming pool products and supplies for pool builds and maintenance.</p><a href="product_list.html" class="btn btn-dark">Explore products</a></div>
+</div>
+<div class="row">
+<div class="row-img rv r"><img src="img/Stainless_steel.jpg" alt="Pipes and fittings" loading="lazy"></div>
+<div class="rv l"><small>Quality trading solutions</small><h2>Pipes and fittings</h2><p>Pipes, connectors and fittings in a wide range of sizes and grades.</p><a href="product_list.html" class="btn btn-dark">Explore products</a></div>
+</div>
+<div class="row">
+<div class="row-img rv l"><img src="img/Materials.jpg" alt="Building and construction materials" loading="lazy"></div>
+<div class="rv r"><small>Quality trading solutions</small><h2>Building and construction materials</h2><p>Dependable supplies for contractors and developers, delivered on schedule.</p><a href="product_list.html" class="btn btn-dark">Explore products</a></div>
+</div>
+</div>
+</section>
+<section class="cats">
+<div class="wrap">
+<div class="head rv"><h2>Our trading categories</h2></div>
+<div class="grid">
+<a class="card rv z" href="single-product.html"><div class="ph"><img src="img/Stainless_bolt_Nut.jpg" alt="Fasteners" loading="lazy"></div><div class="tx"><h3>Fasteners for construction and industry</h3><span>Quality products</span></div></a>
+<a class="card rv z" style="--d:.1s" href="single-product.html"><div class="ph"><img src="img/Concrete%20pouring.jpg" alt="Construction supplies" loading="lazy"></div><div class="tx"><h3>Supplies for building and construction</h3><span>Reliable supplies</span></div></a>
+<a class="card rv z" style="--d:.2s" href="single-product.html"><div class="ph"><img src="img/Pipe.jpg" alt="Pipes and fittings" loading="lazy"></div><div class="tx"><h3>Pipes, connectors and fittings</h3><span>Wide product range</span></div></a>
+<a class="card rv z" href="single-product.html"><div class="ph"><img src="img/swimming_pipe.jpg" alt="Swimming pool products" loading="lazy"></div><div class="tx"><h3>Swimming pool products and supplies</h3><span>Pool essentials</span></div></a>
+<a class="card rv z" style="--d:.1s" href="single-product.html"><div class="ph"><img src="img/Construction_tool.jpg" alt="Hardware tools" loading="lazy"></div><div class="tx"><h3>Hardware tools for building and construction</h3><span>Tools and hardware</span></div></a>
+<a class="card rv z" style="--d:.2s" href="single-product.html"><div class="ph"><img src="img/construction%20binding%20wire.jpg" alt="Wholesale building materials" loading="lazy"></div><div class="tx"><h3>Wholesale building and construction materials</h3><span>Wholesale</span></div></a>
+</div>
+</div>
+</section>
+<section class="quotes">
+<div class="wrap">
+<div class="qbox rv" id="qbox">
+<div class="q on"><p>Your trusted partner for quality building materials, construction supplies and hardware.</p><b>RUKN ALAMEEN TRADING L.L.C.</b></div>
+<div class="q"><p>Reliable solutions in hardware, pipes, fittings and construction materials to meet your business needs.</p><b>RUKN ALAMEEN TRADING L.L.C.</b></div>
+<div class="q"><p>Committed to quality products, dependable service and long-term partnerships across the UAE.</p><b>RUKN ALAMEEN TRADING L.L.C.</b></div>
+</div>
+<div class="dots" id="dots"></div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="head rv"><h2>Building materials, hardware and pipes</h2><p>We specialise in building materials, construction supplies, hardware tools, bolts, nuts, screws, pipes, fittings and swimming pool products.</p></div>
+<div class="why-grid">
+<div class="why rv"><h4>Card payments</h4><p>Pay by credit card for fast, simple checkout.</p></div>
+<div class="why rv" style="--d:.1s"><h4>Online orders</h4><p>Send your list online and we prepare your order.</p></div>
+<div class="why rv" style="--d:.2s"><h4>Delivery</h4><p>Dependable delivery to your site.</p></div>
+<div class="why rv" style="--d:.3s"><h4>Bulk supply</h4><p>Wholesale quantities for contractors and projects.</p></div>
+</div>
+</div>
+</section>
+<section class="cta">
+<div class="wrap rv">
+<h2>Looking for quality building materials?</h2>
+<p>Tell us what you need and we will send a quote for building materials, hardware, pipes, fittings or pool products.</p>
+<div class="btns"><a href="contact.html" class="btn btn-dark">Contact us</a><a href="tel:+971551525576" class="btn btn-ghost" style="border-color:var(--ink);color:var(--ink)">Call +971 55 152 5576</a></div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap fgrid">
+<div class="flogo rv"><a href="index.html"><img src="img/Rukn_Alameen_Trading_Logo.png" alt="Rukn Alameen Trading"></a><p>Your trusted partner for quality building materials, hardware, pipes and fittings.</p></div>
+<div class="rv" style="--d:.1s"><h4>Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="product_list.html">Products</a></li><li><a href="contact.html">Contact us</a></li></ul></div>
+<div class="rv" style="--d:.2s"><h4>Policies</h4><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms and conditions</a></li><li><a href="payment.html">Payment policy</a></li><li><a href="shipping.html">Shipping policy</a></li><li><a href="refund.html">Refund policy</a></li></ul></div>
+<div class="rv" style="--d:.3s"><h4>Contact us</h4><ul><li class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>YOUR EMAIL</span></li><li class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+971551525576">+971 55 152 5576</a></li><li class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Khalid Mohammad Abdulla Alzahid Building</span></li></ul></div>
+</div>
+<div class="copy wrap"><span>&copy; <script>document.write(new Date().getFullYear())</script> RUKN ALAMEEN TRADING L.L.C. All rights reserved.</span><div><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div></div>
 </footer>
-
-    <!--::footer_part end::-->
-
-    <!-- jquery plugins here-->
-    <script src="js/jquery-1.12.1.min.js"></script>
-    <!-- popper js -->
-    <script src="js/popper.min.js"></script>
-    <!-- bootstrap js -->
-    <script src="js/bootstrap.min.js"></script>
-    <!-- magnific popup js -->
-    <script src="js/jquery.magnific-popup.js"></script>
-    <!-- carousel js -->
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.nice-select.min.js"></script>
-    <!-- slick js -->
-    <script src="js/slick.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
-    <script src="js/waypoints.min.js"></script>
-    <script src="js/contact.js"></script>
-    <script src="js/jquery.ajaxchimp.min.js"></script>
-    <script src="js/jquery.form.js"></script>
-    <script src="js/jquery.validate.min.js"></script>
-    <script src="js/mail-script.js"></script>
-    <!-- custom js -->
-    <script src="js/custom.js"></script>
+<script>
+document.querySelectorAll('img').forEach(function(im){im.addEventListener('error',function(){im.style.visibility='hidden';console.warn('Image not found:',im.getAttribute('src'))})});
+var hdr=document.getElementById('hdr'),bar=document.getElementById('bar');
+function onScroll(){var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;hdr.classList.toggle('scrolled',y>50);bar.style.width=(h>0?y/h*100:0)+'%'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+var b=document.getElementById('burger'),m=document.getElementById('menu');
+b.onclick=function(){var o=m.classList.toggle('open');b.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.classList.remove('open')}});
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
+var qs=document.querySelectorAll('.q'),dots=document.getElementById('dots'),i=0,t;
+qs.forEach(function(_,n){var d=document.createElement('button');d.setAttribute('aria-label','Quote '+(n+1));d.onclick=function(){go(n);reset()};dots.appendChild(d)});
+function go(n){i=n;qs.forEach(function(q,k){q.classList.toggle('on',k===n)});[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===n)})}
+function reset(){clearInterval(t);t=setInterval(function(){go((i+1)%qs.length)},5000)}
+go(0);reset();
+</script>
 </body>
-
 </html>
