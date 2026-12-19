@@ -1,6 +1,6 @@
 /* Edit the header and footer ONCE here; every page updates. */
 (function () {
-  var EMAIL = 'YOUR EMAIL';          // <- put your real email
+  var EMAIL = 'sales@ruknalameentrading.com';          // <- put your real email
   var PHONE = '+971551525576';
   var PHONE_TEXT = '+971 55 152 5576';
 
